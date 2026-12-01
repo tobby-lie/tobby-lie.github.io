@@ -3,7 +3,7 @@ title = "About Me"
 template = "about.html"
 +++
 
-Hey, I'm Tobby, I live in Denver, CO with my wife and pug Strawberry. I'm a staff software engineer at [manifold.ai](https://www.manifold.ai/) where I work on the Core Services team.
+Hey, I'm Tobby, I live in Denver, CO with my wife and pug Strawberry. I'm a senior software engineer at [modernfi.com](https://modernfi.com/).
 
 I started my career as a machine learning engineer having been very fascinated by it in college. When I got a big boy job in tech, I realized my physics PhD coworkers were way better than me at math stuff and at the same time the allure of building software beckoned -- the instinct so strongly trained during my years in undergrad and grad school.
 

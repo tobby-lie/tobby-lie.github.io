@@ -1,7 +1,7 @@
 # The URL the site will be built for
 base_url = "https://tobbylie.me"
 title = "Tobby Lie"
-description = "Staff software engineer at Manifold. Resume, work history, and occasional writing."
+description = "Senior software engineer at ModernFi. Resume, work history, and occasional writing."
 
 # theme = "minimal-blog"
 
@@ -19,7 +19,7 @@ insert_anchor_links = "heading"
 theme = "github-dark"
 
 [extra]
-role = "Staff Software Engineer"
+role = "Senior Software Engineer"
 github = "https://github.com/tobby-lie"
 linkedin = "https://www.linkedin.com/in/tobby-lie/"
 email = "tobbylie@gmail.com"
