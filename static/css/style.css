@@ -442,3 +442,26 @@ pre code {
   margin-bottom: 1.5rem;
   color: var(--header-color);
 }
+
+/* Tables in posts */
+.content-column table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.content-column th,
+.content-column td {
+  padding: 0.5rem 0.9rem 0.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+  vertical-align: top;
+}
+
+.content-column th {
+  color: var(--header-color);
+  font-weight: 600;
+}
