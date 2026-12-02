@@ -48,6 +48,20 @@
 
 <div class="resume-section">
     <div class="resume-section-header">
+        <span>Projects</span>
+    </div>
+
+    {% for project in resume.projects %}
+        <div class="resume-row">
+            <span class="role"><a href="{{ get_url(path=project.path) }}">{{ project.name }}</a></span>
+            <span class="leader"></span>
+            <span class="dates">{{ project.date }}</span>
+        </div>
+    {% endfor %}
+</div>
+
+<div class="resume-section">
+    <div class="resume-section-header">
         <span>Education</span>
     </div>
 
