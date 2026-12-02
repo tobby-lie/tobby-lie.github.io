@@ -76,6 +76,11 @@ bullets = [
   "Published novel ML monitoring techniques at TriDurLE Symposium and deployed to CDOT production",
 ]
 
+[[projects]]
+name = "LLM inference lab"
+path = "thoughts/serving-a-model"
+date = "Dec 2026"
+
 [[education]]
 school = "University of Colorado Denver"
 url = "https://www.ucdenver.edu/"
@@ -95,4 +100,4 @@ Languages = ["Python", "TypeScript", "Go", "SQL", "Bash", "C++"]
 "Cloud & Infrastructure" = ["AWS (ECS, EC2, Lambda, ALB, WAF, IAM, CloudWatch, SQS, S3, RDS, DynamoDB, ElastiCache, Route 53, SageMaker, OpenSearch, API Gateway)", "Terraform", "Docker", "Packer", "GitHub Actions"]
 "Backend Development" = ["FastAPI", "Pydantic", "SQLAlchemy", "Auth0", "OAuth 2.0", "Model Context Protocol", "Flipt"]
 "Data Engineering" = ["Snowflake", "PostgreSQL", "dbt", "Alembic", "Airflow", "OpenMetadata"]
-"ML & AI" = ["PyTorch", "RAG", "LLMs", "Anthropic & OpenAI APIs"]
+"ML & LLM Inference" = ["vLLM", "SGLang", "PyTorch", "RAG", "Anthropic & OpenAI APIs"]
