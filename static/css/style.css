@@ -240,8 +240,14 @@ a:hover {
   position: sticky;
   top: 20px;
   align-self: start;
+  box-sizing: border-box;
   max-height: calc(100vh - 40px);
   overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.toc-column::-webkit-scrollbar {
+  display: none;
 }
 
 .toc-nav {
@@ -403,6 +409,12 @@ pre code {
   .about-links {
     flex-wrap: wrap;
     row-gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .toc-column {
+    scroll-behavior: smooth;
   }
 }
 

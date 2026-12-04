@@ -10,9 +10,21 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   if (!tracked.length) return;
 
+  const tocColumn = document.querySelector('.toc-column');
+
+  // The column hides its scroll bar, so center the active link in a list taller than the window.
+  const keepInView = (link) => {
+    const column = tocColumn.getBoundingClientRect();
+    const item = link.getBoundingClientRect();
+    const itemTop = item.top - column.top + tocColumn.scrollTop;
+    tocColumn.scrollTop = itemTop - (tocColumn.clientHeight - item.height) / 2;
+  };
+
   const setActive = (link) => {
     tocLinks.forEach((l) => l.classList.remove('active'));
-    if (link) link.classList.add('active');
+    if (!link) return;
+    link.classList.add('active');
+    keepInView(link);
   };
 
   tocLinks.forEach((link) => {
